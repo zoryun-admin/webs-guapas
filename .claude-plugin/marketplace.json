@@ -1,0 +1,12 @@
+{
+  "name": "webs-guapas",
+  "description": "Skills de diseño y desarrollo web para Claude.",
+  "owner": { "name": "zoryun-admin" },
+  "plugins": [
+    {
+      "name": "webs-guapas",
+      "source": "./",
+      "description": "Skills para crear webs con aspecto de estudio profesional: dirección visual, animación, 3D, accesibilidad, revisión con capturas y publicación."
+    }
+  ]
+}

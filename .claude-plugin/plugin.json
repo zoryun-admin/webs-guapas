@@ -1,0 +1,10 @@
+{
+  "name": "webs-guapas",
+  "version": "1.0.0",
+  "description": "Skills para crear webs con aspecto de estudio profesional: dirección visual, animación, 3D, accesibilidad, revisión con capturas y publicación.",
+  "author": { "name": "zoryun-admin", "url": "https://github.com/zoryun-admin" },
+  "homepage": "https://github.com/zoryun-admin/webs-guapas",
+  "repository": "https://github.com/zoryun-admin/webs-guapas",
+  "license": "Apache-2.0",
+  "keywords": ["web", "diseño", "frontend", "animación", "3d", "threejs", "accesibilidad"]
+}
